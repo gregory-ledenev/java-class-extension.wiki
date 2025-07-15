@@ -660,4 +660,4 @@ The following are limitations of `DynamicClassExtension`:
    interfaces with `@ExtensionInterface` annotation to let developers know that they should check and test dynamic
    operations after any refactorings.
 
-Next >> [Aspects](aspects.md)
+Next >> [Aspects](https://github.com/gregory-ledenev/java-class-extension/wiki/04-%E2%80%90-Aspects)
