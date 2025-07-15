@@ -174,4 +174,4 @@ For scenarios requiring more flexibility or context-specific implementations:
 
 Choose the approach that best fits your application's needs, balancing between shared efficiency and contextual flexibility.
 
-Next >> [Static Class Extensions](static-class-extensions.md)
+Next >> [Static Class Extensions](https://github.com/gregory-ledenev/java-class-extension/wiki/02-%E2%80%90-Static-Class-Extensions)
