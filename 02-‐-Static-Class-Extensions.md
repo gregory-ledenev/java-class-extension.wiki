@@ -166,4 +166,4 @@ If there is a need to explicitly get some non-cached extensions - use the `Dynam
 
 It is possible to explicitly define cache policy per each extension interface. It can be done using the `@ExtensionInterface` annotation amd specifying the `cachePolicy` field.
 
-Next >> [Dynamic Class Extensions](03 - Dynamic-Class-Extensions)
+Next >> [Dynamic Class Extensions](https://github.com/gregory-ledenev/java-class-extension/wiki/03-%E2%80%90-Dynamic-Class-Extensions)
