@@ -126,4 +126,4 @@ The Java Class Extension Library offers several ready to use Advices - lambda fu
 * `Aspects.HandleThrowableAdvice` - allows catching all exceptions and return some value instead 
 * `Aspects.CircuitBreakerAdvice` - allows adding circuit breaker to some operations 
 
-Next >> [Expressions](expressions.md)
+Next >> [Expressions](https://github.com/gregory-ledenev/java-class-extension/wiki/05%E2%80%90-Expressions)
