@@ -123,4 +123,4 @@ providing a flexible and powerful way to interact with the object graph.
 4. Index out-of-bounds access for arrays or lists will throw an exception rather than returning a default value like
    `null`
 
-Next >> [Utilities](utilities.md)
+Next >> [Utilities](https://github.com/gregory-ledenev/java-class-extension/wiki/06-%E2%80%90-Utilities)
